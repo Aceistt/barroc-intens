@@ -20,7 +20,7 @@ We werken volgens Scrum met twee sprints van drie weken.
 ### Ontwerp
 - [x] GitHub-repository aanmaken
 - [x] GitHub Projects opzetten
-- [ ] User Stories en acceptatiecriteria
+- [x] User Stories en acceptatiecriteria
 - [ ] Sprint Backlog samenstellen
 - [ ] Wireframes maken
 - [ ] Activiteitendiagram maken
