@@ -16,7 +16,7 @@
                     'label' => 'Admin',
                     'tabs' => ['Dashboard', 'Klanten', 'Sales', 'Inkoop', 'Planning', 'Onderhoud', 'Finance', 'Gebruikers', 'Instellingen'],
                 ],
-                'sales' => ['label' => 'Sales', 'tabs' => ['Dashboard', 'Klanten', 'Leads', 'Offertes', 'Orders', 'Taken', 'Berichten']],
+                'sales' => ['label' => 'Sales', 'tabs' => ['Dashboard', 'Klanten', 'Leads', 'Offertes', 'Orders', 'Storing melden', 'Taken', 'Berichten']],
                 'finance' => ['label' => 'Finance', 'tabs' => ['Dashboard', 'Facturen', 'Betalingen', 'Rapportages', 'Taken', 'Meldingen']],
                 'inkoop' => ['label' => 'Inkoop', 'tabs' => ['Dashboard', 'Voorraad', 'Leveranciers', 'Inkooporders', 'Taken', 'Berichten']],
                 'maintenance' => ['label' => 'Maintenance', 'tabs' => ['Dashboard', 'Storingen', 'Werkbonnen', 'Planning', 'Taken', 'Berichten']],
@@ -28,6 +28,7 @@
             $tabRoutes = [
                 'Dashboard' => 'dashboard',
                 'Storingen' => 'fault-reports.index',
+                'Storing melden' => 'fault-reports.create',
                 'Werkbonnen' => 'work-orders.index',
                 'Planning' => 'planning.index',
                 'Taken' => 'tasks.index',

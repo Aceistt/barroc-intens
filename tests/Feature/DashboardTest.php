@@ -79,7 +79,7 @@ class DashboardTest extends TestCase
     {
         return [
             'finance' => ['Finance', ['Dashboard', 'Facturen', 'Betalingen', 'Rapportages', 'Taken', 'Meldingen']],
-            'sales' => ['Sales', ['Dashboard', 'Klanten', 'Leads', 'Offertes', 'Orders', 'Taken', 'Berichten']],
+            'sales' => ['Sales', ['Dashboard', 'Klanten', 'Leads', 'Offertes', 'Orders', 'Storing melden', 'Taken', 'Berichten']],
             'inkoop' => ['Inkoop', ['Dashboard', 'Voorraad', 'Leveranciers', 'Inkooporders', 'Taken', 'Berichten']],
             'maintenance' => ['Maintenance', ['Dashboard', 'Storingen', 'Werkbonnen', 'Planning', 'Taken', 'Berichten']],
             'planner' => ['Planner', ['Dashboard', 'Planning', 'Afspraken', 'Storingen']],

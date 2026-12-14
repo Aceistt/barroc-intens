@@ -1,5 +1,6 @@
 <?php
 
+use App\Livewire\FaultReports\Create as FaultReportCreate;
 use App\Livewire\FaultReports\Index as FaultReportIndex;
 use App\Models\FaultReport;
 use Illuminate\Support\Facades\Route;
@@ -12,6 +13,10 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::livewire('storingen', FaultReportIndex::class)
         ->middleware('can:viewAny,'.FaultReport::class)
         ->name('fault-reports.index');
+
+    Route::livewire('storingen/nieuw', FaultReportCreate::class)
+        ->middleware('can:create,'.FaultReport::class)
+        ->name('fault-reports.create');
 
     // Simpele pagina's die later verder uitgewerkt worden.
     Route::view('werkbonnen', 'pages.werkbonnen')->name('work-orders.index');
